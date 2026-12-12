@@ -1,0 +1,48 @@
+# ---------- Secrets: never commit these ----------
+app/lib/config.dart
+**/secrets.h
+.env
+*.env
+google-services.json
+GoogleService-Info.plist
+serviceAccountKey*.json
+
+# ---------- Flutter / Dart ----------
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+android/.gradle/
+android/local.properties
+android/key.properties
+**/android/**/gradle-wrapper.jar
+*.jks
+*.keystore
+ios/Pods/
+ios/.symlinks/
+**/Flutter/ephemeral/
+# pubspec.lock and .metadata ARE committed on purpose (this is an app, not a library)
+
+# ---------- Arduino / ESP32 ----------
+*.elf
+*.map
+*.hex
+*.bin
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---------- OS and editor noise ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+~$*

@@ -1,0 +1,40 @@
+{
+  "venues": {
+    "venue_1": {
+      "name": "Retail Store",
+      "category": "Retail",
+      "address": "Sample address",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "entryCount": 0,
+      "exitCount": 0,
+      "currentOccupancy": 0,
+      "queueLength": 0,
+      "lastUpdated": 1735500000
+    },
+    "venue_2": {
+      "name": "City Hospital",
+      "category": "Hospitals",
+      "address": "Sample address",
+      "latitude": 12.9784,
+      "longitude": 77.6408,
+      "entryCount": 10,
+      "exitCount": 8,
+      "currentOccupancy": 2,
+      "queueLength": 0,
+      "lastUpdated": 1735500000
+    },
+    "venue_3": {
+      "name": "Central Mall",
+      "category": "Malls",
+      "address": "Sample address",
+      "latitude": 12.9352,
+      "longitude": 77.6245,
+      "entryCount": 60,
+      "exitCount": 36,
+      "currentOccupancy": 24,
+      "queueLength": 9,
+      "lastUpdated": 1735500000
+    }
+  }
+}
