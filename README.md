@@ -12,9 +12,9 @@ Smart queue and live crowd monitoring. A sensor unit at a venue's door counts pe
 
 ## Screenshots
 
-| Home | Map | Venue popup | Profile |
-|---|---|---|---|
-| ![Home](docs/images/screens/home.png) | ![Map](docs/images/screens/map.png) | ![Popup](docs/images/screens/popup.png) | ![Profile](docs/images/screens/profile.png) |
+| Home | Map | Profile |
+|---|---|---|
+| ![Home](docs/images/screens/home.png) | ![Map](docs/images/screens/map.png) | ![Profile](docs/images/screens/profile.png) |
 
 ## How it works
 
@@ -161,8 +161,7 @@ The app's numbers change every few seconds.
 |---|---|
 | Login | Email and password sign-in or sign-up through Firebase Authentication |
 | Home | Mini map with a rotating category label, live venue card, queue length, shortcuts |
-| Map | Search, color-coded pins by crowd level, venue list, tap a pin for details |
-| Venue popup | Occupancy, queue length, entries, category and address |
+| Map | Search, color-coded pins by crowd level, venue list |
 | Profile | Signed-in name and email, menu, log out |
 
 Crowd level comes from occupancy: Low up to 5, Medium up to 15, High above. These thresholds are placeholders and should become per-venue capacity values.
@@ -171,10 +170,10 @@ Crowd level comes from occupancy: Low up to 5, Medium up to 15, High above. Thes
 
 | Area | State |
 |---|---|
-| Flutter app: Home, Map, Profile, popup, login | Working |
+| Flutter app: Home, Map, Profile, login | Working |
 | Live data from Firebase into the app | Working |
 | Ultrasonic distance reading | Working |
-| Wi-Fi and Firebase push from the ESP32 |
+| Wi-Fi and Firebase push from the ESP32 | Working |
 | ToF distance reading | In debugging: `init()` succeeds but measurements time out |
 | Entry and exit counting logic | Working |
 | Queue length from the ultrasonic sensor | Working |
@@ -191,12 +190,54 @@ Crowd level comes from occupancy: Low up to 5, Medium up to 15, High above. Thes
 - Login only identifies the user in the app. It does not protect the database. Add security rules.
 - The ESP32 sketches use `setInsecure()`, which skips TLS certificate checks. Prototype only.
 
-
 ## Documentation
 
 Reports, review documents, study notes and diagrams are listed in [docs/README.md](docs/README.md).
 
 ## Team
 
-Add team member names and roles here.
+Built by three people, each owning a different part of the system.
 
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Abhinav Vedantham
+*Firmware, cloud and app backend*
+
+- Wrote the ESP32 firmware in Arduino C++
+- Set up Firebase and the data model
+- Wrote the Python tooling and mock data
+- Built the app's data and login layer
+- Researched and documented the project
+- Worked out the sensor pin mapping
+- Kept the team's work moving together
+
+</td>
+<td width="33%" valign="top">
+
+### Nanda Gopika
+*UI design and hardware prototype*
+
+- Designed the app from scratch
+- Chose the look and feel and color palette
+- Designed every screen and widget
+- Helped with the hardware connections
+- Built the hardware prototype
+
+</td>
+<td width="33%" valign="top">
+
+### Rakshana
+*Hardware, code execution, testing and reports*
+
+- Wired the hardware connections
+- Prepared the project timeline and plans
+- Worked on the reports
+- Executed all the codes
+- Tested the whole system end to end, from the sensors to the app
+- Tested the hardware prototype
+
+</td>
+</tr>
+</table>
